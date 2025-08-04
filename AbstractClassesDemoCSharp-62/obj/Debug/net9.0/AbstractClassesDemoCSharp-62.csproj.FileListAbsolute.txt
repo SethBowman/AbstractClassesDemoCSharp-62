@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\bin\Debug\net9.0\AbstractClassesDemoCSharp-62.exe
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\bin\Debug\net9.0\AbstractClassesDemoCSharp-62.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\bin\Debug\net9.0\AbstractClassesDemoCSharp-62.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\bin\Debug\net9.0\AbstractClassesDemoCSharp-62.dll
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\bin\Debug\net9.0\AbstractClassesDemoCSharp-62.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\AbstractClassesDemoCSharp-62.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\AbstractClassesDemoCSharp-62.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\AbstractClassesDemoCSharp-62.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\AbstractClassesDemoCSharp-62.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\AbstractClassesDemoCSharp-62.dll
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\refint\AbstractClassesDemoCSharp-62.dll
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\AbstractClassesDemoCSharp-62.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\AbstractClassesDemoCSharp-62.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\AbstractClassesDemoCSharp-62\AbstractClassesDemoCSharp-62\obj\Debug\net9.0\ref\AbstractClassesDemoCSharp-62.dll
